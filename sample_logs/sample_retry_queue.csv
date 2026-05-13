@@ -1,0 +1,4 @@
+email,event_type,timestamp,message_id,details,batch_id,retry_attempt,retry_status,name
+sunder.xxxxx@yyyyyy.com,Bounce,2026-05-11 11:06:37.844457+00:00,0100019e16b6170b-cc0bb7c8-1b38-4a80-9547-0f6dc2dc7707-000000,Transient,20260511_1632,2,SENT,Sunder_XXX
+sunderxxxxx@yahoo.com,Bounce,2026-05-11 11:06:27.446552+00:00,0100019e16b783b7-6297b5be-e98e-4190-ad5c-e3222e527416-000000,Transient,20260511_1632,2,SENT,Sunder_Y
+sunderxxxxx@gmail.com,Bounce,2026-05-11 11:04:54.638338+00:00,0100019e16b618ed-0e6c9c19-2916-4df7-b09b-0fac983de190-000000,Transient,20260511_1632,2,SENT,

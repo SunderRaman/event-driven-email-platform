@@ -1,0 +1,22 @@
+Hi {name},
+
+	We’re inviting you to participate in a short survey .
+
+	The survey is for small businesses, and your perspective would be valuable.
+
+	It will take approximately 7-10 minutes to complete.
+
+	As a thank-you for your time:
+	  -- All participants will receive USD XX upon completion
+
+
+	Your responses will remain strictly confidential and used only for research purposes.
+
+
+	Survey link: 
+		<Link to Survey>
+		
+	We appreciate your time and look forward to your inputs.
+
+   Best regards,
+    

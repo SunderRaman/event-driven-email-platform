@@ -1,0 +1,4 @@
+﻿email,event_type,timestamp,message_id,details,batch_id
+sunderxxxxx@gmail.com,Delivery,2026-05-12T12:11:27.604925+00:00,0100019e1c1964bf-27a28cf9-7069-49d5-b23a-f7ac103ab103-000000,Delivered,20260512_1741
+sunderxxxxx@yahoo.com,Delivery,2026-05-12T12:11:28.004559+00:00,0100019e1c19629d-5929e2b0-d15d-4f3d-8c8f-2ce3f847403d-000000,Delivered,20260512_1741
+sunder.xxxxx@yyyyy.com,Delivery,2026-05-12T12:11:29.852130+00:00,0100019e1c1966d0-cbb8a9e4-76cb-4aff-867d-9f48eb79e5c8-000000,Delivered,20260512_1741
